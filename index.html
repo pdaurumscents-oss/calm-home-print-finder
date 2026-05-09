@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Calm Home Print Finder | Studio Forma Crafts</title>
+  <meta name="description" content="Tell us about your home and discover printable wall art that may fit your space beautifully." />
+  <style>
+    :root{
+      --bg:#f7f2ec;
+      --card:#fffaf4;
+      --text:#453b33;
+      --sub:#7a6d62;
+      --muted:#a89786;
+      --line:#e5d9cc;
+      --accent:#a98263;
+      --accent-dark:#7f6049;
+      --cream:#fbf7f1;
+      --shadow:0 16px 45px rgba(72,58,45,.10);
+      --radius:24px;
+    }
+
+    *{box-sizing:border-box}
+
+    html{scroll-behavior:smooth}
+
+    body{
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+      background:
+        radial-gradient(circle at 15% 8%, rgba(255,255,255,.85), transparent 26%),
+        radial-gradient(circle at 90% 0%, rgba(214,194,174,.35), transparent 28%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.5;
+    }
+
+    a{color:inherit}
+
+    .wrap{
+      width:min(1160px,92%);
+      margin:0 auto;
+      padding:28px 0 70px;
+    }
+
+    .topbar{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:16px;
+      margin-bottom:18px;
+      color:var(--sub);
+      font-size:14px;
+    }
+
+    .brand{
+      font-weight:700;
+      letter-spacing:.06em;
+      text-transform:uppercase;
+      color:var(--accent-dark);
+    }
+
+    .shop-link{
+      text-decoration:none;
+      border:1px solid var(--line);
+      background:rgba(255,250,244,.7);
+      border-radius:999px;
+      padding:9px 13px;
+    }
+
+    .hero{
+      text-align:center;
+      padding:40px 16px 26px;
+    }
+
+    .eyebrow{
+      display:inline-block;
+      margin-bottom:14px;
+      padding:7px 12px;
+      border:1px solid var(--line);
+      border-radius:999px;
+      color:var(--accent-dark);
+      background:rgba(255,250,244,.7);
+      font-size:13px;
+      font-weight:700;
+      letter-spacing:.06em;
+      text-transform:uppercase;
+    }
+
+    .hero h1{
+      margin:0 0 12px;
+      font-family:Georgia,"Times New Roman",serif;
+      font-size:clamp(34px,6vw,68px);
+      font-weight:500;
+      letter-spacing:-.045em;
+      line-height:1.02;
+    }
+
+    .hero p{
+      max-width:720px;
+      margin:0 auto;
+      color:var(--sub);
+      font-size:17px;
+    }
+
+    .hero-actions{
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:12px;
+      margin-top:22px;
+    }
+
+    .panel{
+      background:rgba(255,250,244,.86);
+      backdrop-filter:blur(10px);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:26px;
+      margin-top:18px;
+    }
+
+    .section-title{
+      margin:0 0 14px;
+      font-family:Georgia,"Times New Roman",serif;
+      font-size:28px;
+      font-weight:500;
+      letter-spacing:-.02em;
+    }
+
+    .section-sub{
+      margin:0 0 18px;
+      color:var(--sub);
+    }
+
+    .question{
+      margin-bottom:24px;
+      padding-bottom:20px;
+      border-bottom:1px solid var(--line);
+    }
+
+    .question:last-of-type{
+      border-bottom:none;
+      margin-bottom:12px;
+      padding-bottom:0;
+    }
+
+    .question h3{
+      font-size:18px;
+      margin:0 0 12px;
+    }
+
+    .options{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+    }
+
+    .chip{
+      border:1px solid var(--line);
+      background:#fff;
+      color:var(--text);
+      border-radius:999px;
+      padding:10px 15px;
+      cursor:pointer;
+      transition:.18s ease;
+      font-size:14px;
+      user-select:none;
+    }
+
+    .chip:hover{
+      border-color:var(--accent);
+      transform:translateY(-1px);
+    }
+
+    .chip.selected{
+      background:var(--accent);
+      color:#fff;
+      border-color:var(--accent);
+      box-shadow:0 8px 20px rgba(169,130,99,.22);
+    }
+
+    .searchbox{
+      width:100%;
+      margin-top:6px;
+      border:1px solid var(--line);
+      border-radius:18px;
+      background:#fff;
+      padding:14px 15px;
+      font-size:15px;
+      color:var(--text);
+      outline:none;
+    }
+
+    .searchbox:focus{
+      border-color:var(--accent);
+      box-shadow:0 0 0 4px rgba(169,130,99,.10);
+    }
+
+    .actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+      margin-top:18px;
+    }
+
+    button,.btn{
+      appearance:none;
+      border:none;
+      cursor:pointer;
+      border-radius:999px;
+      padding:13px 20px;
+      font-size:15px;
+      font-weight:700;
+      transition:.18s ease;
+      text-decoration:none;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+    }
+
+    .btn-primary{
+      background:var(--accent);
+      color:#fff;
+    }
+
+    .btn-primary:hover{
+      background:var(--accent-dark);
+      transform:translateY(-1px);
+    }
+
+    .btn-secondary{
+      background:#fff;
+      color:var(--text);
+      border:1px solid var(--line);
+    }
+
+    .btn-secondary:hover{background:#f8f1e9}
+
+    .note{
+      margin-top:14px;
+      color:var(--sub);
+      font-size:14px;
+    }
+
+    .results-header{
+      display:none;
+      margin-top:30px;
+    }
+
+    .results-header.show{display:block}
+
+    .summary-pill{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      margin-top:14px;
+    }
+
+    .summary-pill span{
+      background:#f0e5d9;
+      color:var(--accent-dark);
+      border-radius:999px;
+      padding:7px 10px;
+      font-size:12px;
+      font-weight:700;
+    }
+
+    .results-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(245px,1fr));
+      gap:18px;
+      margin-top:18px;
+    }
+
+    .card{
+      background:rgba(255,250,244,.92);
+      border:1px solid var(--line);
+      border-radius:22px;
+      overflow:hidden;
+      box-shadow:var(--shadow);
+      display:flex;
+      flex-direction:column;
+      min-height:100%;
+    }
+
+    .art{
+      position:relative;
+      height:240px;
+      background:linear-gradient(135deg,#efe4d8,#f9f4ee);
+      display:grid;
+      place-items:center;
+      overflow:hidden;
+      border-bottom:1px solid var(--line);
+    }
+
+    .art:before{
+      content:"";
+      position:absolute;
+      inset:28px;
+      border:1px solid rgba(127,96,73,.23);
+      border-radius:14px;
+      background:rgba(255,255,255,.32);
+    }
+
+    .art.abstract:after{
+      content:"";
+      position:absolute;
+      width:150px;height:150px;
+      border-radius:42% 58% 55% 45%;
+      background:rgba(169,130,99,.23);
+      transform:rotate(-18deg);
+    }
+
+    .art.botanical:after{
+      content:"";
+      position:absolute;
+      width:92px;height:150px;
+      border-left:3px solid rgba(104,125,91,.55);
+      border-radius:50%;
+      transform:rotate(20deg);
+      box-shadow:26px -8px 0 -22px rgba(104,125,91,.65), -26px 18px 0 -22px rgba(104,125,91,.65);
+    }
+
+    .art.typography:after{
+      content:"Aa";
+      position:absolute;
+      font-family:Georgia,"Times New Roman",serif;
+      font-size:54px;
+      color:rgba(127,96,73,.62);
+      letter-spacing:-.08em;
+    }
+
+    .art.bathroom:after{
+      content:"SPA";
+      position:absolute;
+      font-family:Georgia,"Times New Roman",serif;
+      font-size:42px;
+      color:rgba(127,96,73,.55);
+      letter-spacing:.15em;
+    }
+
+    .art.midcentury:after{
+      content:"";
+      position:absolute;
+      width:126px;height:126px;
+      background:
+        radial-gradient(circle at 25% 30%, rgba(119,83,62,.52) 0 22%, transparent 23%),
+        radial-gradient(circle at 70% 72%, rgba(169,130,99,.40) 0 26%, transparent 27%),
+        linear-gradient(135deg, transparent 0 45%, rgba(80,62,51,.25) 46% 55%, transparent 56%);
+      border-radius:18px;
+    }
+
+    .art.zen:after{
+      content:"";
+      position:absolute;
+      width:150px;height:72px;
+      border-bottom:4px solid rgba(60,55,50,.48);
+      border-radius:50%;
+      transform:rotate(-7deg);
+    }
+
+    .art-title{
+      position:relative;
+      z-index:2;
+      max-width:74%;
+      text-align:center;
+      margin-top:150px;
+      font-size:12px;
+      line-height:1.25;
+      color:var(--muted);
+      font-weight:700;
+    }
+
+    .card-body{
+      padding:16px;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      flex:1;
+    }
+
+    .badge{
+      align-self:flex-start;
+      font-size:12px;
+      padding:6px 10px;
+      border-radius:999px;
+      background:#efe2d5;
+      color:var(--accent-dark);
+      font-weight:800;
+      letter-spacing:.02em;
+    }
+
+    .card h4{
+      margin:0;
+      font-size:16.5px;
+      line-height:1.35;
+    }
+
+    .meta{
+      color:var(--sub);
+      font-size:13px;
+    }
+
+    .why{
+      font-size:14px;
+      color:var(--text);
+      margin:0;
+    }
+
+    .score{
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    .card-actions{
+      margin-top:auto;
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    .card-actions a{
+      text-decoration:none;
+      display:inline-flex;
+      border-radius:999px;
+      padding:10px 14px;
+      font-size:14px;
+      font-weight:700;
+    }
+
+    .link-primary{
+      background:var(--accent);
+      color:#fff;
+    }
+
+    .link-secondary{
+      background:#fff;
+      color:var(--text);
+      border:1px solid var(--line);
+    }
+
+    .empty{
+      display:none;
+      margin-top:18px;
+      padding:18px;
+      background:#fffaf5;
+      border:1px dashed var(--line);
+      border-radius:16px;
+      color:var(--sub);
+    }
+
+    .empty.show{display:block}
+
+    .footer-shop{
+      text-align:center;
+      margin-top:24px;
+      display:none;
+    }
+
+    .footer-shop.show{display:block}
+
+    .small{
+      font-size:13px;
+      color:var(--sub);
+      margin:0 auto 12px;
+      max-width:720px;
+    }
+
+    @media(max-width:640px){
+      .wrap{width:min(94%,1160px);padding-top:18px}
+      .panel{padding:18px;border-radius:20px}
+      .topbar{align-items:flex-start;flex-direction:column}
+      .art{height:220px}
+      .hero{padding-top:24px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">Studio Forma Crafts</div>
+      <a class="shop-link" href="https://studioformacrafts.etsy.com" target="_blank" rel="noopener">Open Etsy Shop</a>
+    </div>
+
+    <section class="hero">
+      <div class="eyebrow">Free printable art finder</div>
+      <h1>The Calm Home<br>Print Finder</h1>
+      <p>Tell us about your home and we’ll suggest printable wall art that may fit your space beautifully.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#finder">Find My Matches</a>
+        <a class="btn btn-secondary" href="https://studioformacrafts.etsy.com" target="_blank" rel="noopener">Browse Full Shop</a>
+      </div>
+    </section>
+
+    <section class="panel" id="finder">
+      <h2 class="section-title">Find Your Matches</h2>
+      <p class="section-sub">Choose one answer from each question. You can also type a few keywords if you already know what you want.</p>
+
+      <div class="question" data-question="room">
+        <h3>1) Where would you like to place the artwork?</h3>
+        <div class="options">
+          <div class="chip" data-value="bedroom">Bedroom</div>
+          <div class="chip" data-value="living-room">Living Room</div>
+          <div class="chip" data-value="bathroom">Bathroom</div>
+          <div class="chip" data-value="home-office">Home Office</div>
+          <div class="chip" data-value="entryway">Entryway / Hallway</div>
+        </div>
+      </div>
+
+      <div class="question" data-question="colors">
+        <h3>2) What colors are already in your room?</h3>
+        <div class="options">
+          <div class="chip" data-value="beige">Beige / Cream / Ivory</div>
+          <div class="chip" data-value="warm-wood">Warm wood / Earth tones</div>
+          <div class="chip" data-value="soft-gray">White / Soft gray</div>
+          <div class="chip" data-value="green">Green plants / Natural textures</div>
+          <div class="chip" data-value="dark-accent">Dark or modern accents</div>
+        </div>
+      </div>
+
+      <div class="question" data-question="mood">
+        <h3>3) What does your space need most?</h3>
+        <div class="options">
+          <div class="chip" data-value="calm">More calm</div>
+          <div class="chip" data-value="warm">More warmth</div>
+          <div class="chip" data-value="soft-focal-point">A soft focal point</div>
+          <div class="chip" data-value="natural">A natural touch</div>
+          <div class="chip" data-value="meaningful">A meaningful quote</div>
+        </div>
+      </div>
+
+      <div class="question" data-question="style">
+        <h3>4) Which style feels closest to your home?</h3>
+        <div class="options">
+          <div class="chip" data-value="japandi">Japandi / Scandinavian</div>
+          <div class="chip" data-value="minimalist">Minimalist</div>
+          <div class="chip" data-value="soft-neutral">Soft neutral</div>
+          <div class="chip" data-value="wabi-sabi">Wabi Sabi</div>
+          <div class="chip" data-value="mid-century">Mid Century Modern</div>
+        </div>
+      </div>
+
+      <div class="question">
+        <h3>Optional: Describe your room or search by style</h3>
+        <input id="quickSearch" class="searchbox" type="text" placeholder="Example: beige bedroom calm botanical / bathroom spa / mid century living room" />
+      </div>
+
+      <div class="actions">
+        <button class="btn-primary" id="findBtn">Show My Matches</button>
+        <button class="btn-secondary" id="resetBtn">Reset</button>
+      </div>
+
+      <div class="note">
+        This tool suggests prints based on your answers. Purchases are completed securely on Etsy.
+      </div>
+    </section>
+
+    <section class="results-header" id="resultsHeader">
+      <div class="panel">
+        <h2 class="section-title">Your Wall Art Matches</h2>
+        <p style="margin:0;color:var(--sub)">Based on your room style, colors, and mood, these printable wall art pieces may work beautifully in your home.</p>
+        <div class="summary-pill" id="answerSummary"></div>
+      </div>
+    </section>
+
+    <div class="empty" id="emptyState">
+      We couldn't find strong matches yet. Please try choosing all 4 answers, or browse the full Etsy collection below.
+    </div>
+
+    <section class="results-grid" id="resultsGrid"></section>
+
+    <div class="footer-shop" id="footerShop">
+      <p class="small">These are suggested matches based on your answers. You can always explore the full collection and choose what feels right for your home.</p>
+      <a class="btn btn-primary" href="https://studioformacrafts.etsy.com" target="_blank" rel="noopener">Browse All Printable Wall Art on Etsy</a>
+    </div>
+  </div>
+
+  <script>
+    const FULL_SHOP_URL = "https://studioformacrafts.etsy.com";
+
+    const products = [
+      {
+        title: "Bathroom Wall Art Set, Minimalist Beige Typography Prints",
+        link: "https://studioformacrafts.etsy.com/listing/4484592509",
+        room: ["bathroom"],
+        colors: ["beige","warm-wood","soft-gray"],
+        mood: ["calm","meaningful"],
+        style: ["minimalist","japandi","soft-neutral"],
+        type: ["bathroom","typography","quote","set-of-3"],
+        bestFor: "Bathroom, guest bathroom, spa bathroom",
+        visual: "bathroom"
+      },
+      {
+        title: "Calm Is Power Typography Print",
+        link: "https://studioformacrafts.etsy.com/listing/4475020193",
+        room: ["bedroom","home-office","entryway"],
+        colors: ["beige","soft-gray","warm-wood"],
+        mood: ["calm","meaningful"],
+        style: ["minimalist","japandi","soft-neutral"],
+        type: ["typography","quote"],
+        bestFor: "Bedroom, home office, reading corner",
+        visual: "typography"
+      },
+      {
+        title: "Japandi Abstract Desert Sun Print Set",
+        link: "https://studioformacrafts.etsy.com/listing/4468542154",
+        room: ["bedroom","living-room","entryway"],
+        colors: ["beige","warm-wood"],
+        mood: ["warm","soft-focal-point","calm"],
+        style: ["japandi","scandinavian","soft-neutral"],
+        type: ["abstract","landscape","set-of-3"],
+        bestFor: "Bedroom, living room, above console",
+        visual: "abstract"
+      },
+      {
+        title: "Patina Blue Beige Neutral Prints",
+        link: "https://studioformacrafts.etsy.com/listing/4494512824",
+        room: ["bedroom","living-room","entryway"],
+        colors: ["beige","soft-gray"],
+        mood: ["calm","soft-focal-point"],
+        style: ["japandi","scandinavian","soft-neutral"],
+        type: ["abstract","set-of-2","blue-accent"],
+        bestFor: "Bedroom, living room, above sofa",
+        visual: "abstract",
+        bestseller: true
+      },
+      {
+        title: "Japandi Abstract Wall Art Print, Neutral Beige Curves",
+        link: "https://studioformacrafts.etsy.com/listing/4465939976",
+        room: ["bedroom","living-room","entryway"],
+        colors: ["beige","warm-wood"],
+        mood: ["calm","soft-focal-point"],
+        style: ["japandi","scandinavian","soft-neutral"],
+        type: ["abstract","organic","curves"],
+        bestFor: "Bedroom, living room, entryway",
+        visual: "abstract"
+      },
+      {
+        title: "Japandi Abstract Wall Art, Beige Scandinavian Poster",
+        link: "https://studioformacrafts.etsy.com/listing/4464918758",
+        room: ["bedroom","living-room"],
+        colors: ["beige","warm-wood","soft-gray"],
+        mood: ["calm","warm"],
+        style: ["japandi","scandinavian","soft-neutral"],
+        type: ["abstract"],
+        bestFor: "Bedroom, living room",
+        visual: "abstract"
+      },
+      {
+        title: "Japandi Abstract Wall Art, Neutral Beige Minimalist Landscape Print",
+        link: "https://studioformacrafts.etsy.com/listing/4466483149",
+        room: ["bedroom","living-room","entryway"],
+        colors: ["beige","warm-wood"],
+        mood: ["calm","warm"],
+        style: ["japandi","minimalist","soft-neutral"],
+        type: ["abstract","landscape"],
+        bestFor: "Bedroom, living room, hallway",
+        visual: "abstract"
+      },
+      {
+        title: "Japandi Abstract Wall Art, Neutral Beige Minimalist Poster",
+        link: "https://studioformacrafts.etsy.com/listing/4467546914",
+        room: ["bedroom","living-room","home-office"],
+        colors: ["beige","soft-gray"],
+        mood: ["calm","soft-focal-point"],
+        style: ["japandi","minimalist","soft-neutral"],
+        type: ["abstract"],
+        bestFor: "Bedroom, living room, home office",
+        visual: "abstract"
+      },
+      {
+        title: "Japandi Abstract Wall Art, Neutral Beige Organic Shape",
+        link: "https://studioformacrafts.etsy.com/listing/4470208629",
+        room: ["bedroom","living-room","entryway"],
+        colors: ["beige","warm-wood"],
+        mood: ["calm","soft-focal-point"],
+        style: ["japandi","scandinavian","soft-neutral","wabi-sabi"],
+        type: ["abstract","organic"],
+        bestFor: "Bedroom, living room, entryway",
+        visual: "abstract"
+      },
+      {
+        title: "Japandi Abstract Wall Art, Neutral Beige Organic Poster",
+        link: "https://studioformacrafts.etsy.com/listing/4489086016",
+        room: ["bedroom","living-room","entryway"],
+        colors: ["beige","warm-wood"],
+        mood: ["calm","soft-focal-point"],
+        style: ["japandi","scandinavian","soft-neutral","wabi-sabi"],
+        type: ["abstract","organic"],
+        bestFor: "Bedroom, living room, entryway",
+        visual: "abstract"
+      },
+      {
+        title: "Japandi Abstract Wall Art, Neutral Beige Taupe Poster",
+        link: "https://studioformacrafts.etsy.com/listing/4469047529",
+        room: ["bedroom","living-room","entryway"],
+        colors: ["beige","warm-wood"],
+        mood: ["calm","warm"],
+        style: ["japandi","wabi-sabi","soft-neutral"],
+        type: ["abstract"],
+        bestFor: "Bedroom, living room, hallway",
+        visual: "abstract"
+      },
+      {
+        title: "Japandi Abstract Wall Art, Neutral Geometric Beige Poster",
+        link: "https://studioformacrafts.etsy.com/listing/4467029356",
+        room: ["living-room","entryway","home-office","bedroom"],
+        colors: ["beige","warm-wood"],
+        mood: ["soft-focal-point","calm"],
+        style: ["japandi","minimalist","soft-neutral"],
+        type: ["abstract","geometric"],
+        bestFor: "Living room, entryway, home office",
+        visual: "abstract"
+      },
+      {
+        title: "Japandi Arch Print Set, Beige Abstract Neutral Wall Art",
+        link: "https://studioformacrafts.etsy.com/listing/4487434224",
+        room: ["bedroom","living-room","entryway"],
+        colors: ["beige","warm-wood"],
+        mood: ["calm","warm","soft-focal-point"],
+        style: ["japandi","scandinavian","soft-neutral"],
+        type: ["abstract","arch","set-of-2"],
+        bestFor: "Bedroom, living room, entryway",
+        visual: "abstract"
+      },
+      {
+        title: "Japandi Arch Wall Art, Beige Abstract Printable",
+        link: "https://studioformacrafts.etsy.com/listing/4485258142",
+        room: ["bedroom","living-room","entryway"],
+        colors: ["beige","warm-wood"],
+        mood: ["warm","soft-focal-point","calm"],
+        style: ["japandi","minimalist","soft-neutral"],
+        type: ["abstract","arch"],
+        bestFor: "Bedroom, living room, entryway",
+        visual: "abstract"
+      },
+      {
+        title: "Japandi Bathroom Wall Art Set, Neutral Beige Spa Prints",
+        link: "https://studioformacrafts.etsy.com/listing/4497237228",
+        room: ["bathroom"],
+        colors: ["beige","warm-wood","green","soft-gray"],
+        mood: ["calm","natural","meaningful"],
+        style: ["japandi","wabi-sabi","soft-neutral","minimalist"],
+        type: ["bathroom","spa","set-of-3"],
+        bestFor: "Bathroom, spa bathroom, guest bathroom",
+        visual: "bathroom"
+      },
+      {
+        title: "Japandi Beige Geometric Wall Art, Neutral Abstract Printable Poster",
+        link: "https://studioformacrafts.etsy.com/listing/4476958112",
+        room: ["living-room","entryway","bedroom","home-office"],
+        colors: ["beige","warm-wood","soft-gray"],
+        mood: ["soft-focal-point","calm"],
+        style: ["japandi","minimalist","scandinavian","soft-neutral"],
+        type: ["abstract","geometric"],
+        bestFor: "Living room, bedroom, entryway",
+        visual: "abstract",
+        bestseller: true
+      },
+      {
+        title: "Japandi Botanical Print, Abstract Leaf Branch",
+        link: "https://studioformacrafts.etsy.com/listing/4492884147",
+        room: ["bedroom","bathroom","entryway","living-room"],
+        colors: ["beige","green","warm-wood"],
+        mood: ["natural","calm"],
+        style: ["japandi","minimalist","soft-neutral","wabi-sabi"],
+        type: ["botanical","leaf"],
+        bestFor: "Bedroom, bathroom, entryway",
+        visual: "botanical"
+      },
+      {
+        title: "Japandi Botanical Wall Art Set, Neutral Beige Eucalyptus Olive Branch Prints",
+        link: "https://studioformacrafts.etsy.com/listing/4473374804",
+        room: ["bedroom","bathroom","entryway","living-room"],
+        colors: ["beige","green","warm-wood"],
+        mood: ["natural","calm"],
+        style: ["japandi","scandinavian","soft-neutral"],
+        type: ["botanical","eucalyptus","olive","set-of-2"],
+        bestFor: "Bedroom, bathroom, living room",
+        visual: "botanical"
+      },
+      {
+        title: "Japandi Botanical Wall Art Set, Neutral Minimalist Printable Decor",
+        link: "https://studioformacrafts.etsy.com/listing/4464456741",
+        room: ["bedroom","bathroom","entryway","living-room"],
+        colors: ["beige","green","warm-wood","soft-gray"],
+        mood: ["natural","calm"],
+        style: ["japandi","minimalist","soft-neutral"],
+        type: ["botanical","set-of-2"],
+        bestFor: "Bedroom, bathroom, entryway",
+        visual: "botanical"
+      },
+      {
+        title: "Japandi Desert Sun Moon Print Set",
+        link: "https://studioformacrafts.etsy.com/listing/4469639738",
+        room: ["bedroom","living-room","entryway"],
+        colors: ["beige","warm-wood"],
+        mood: ["warm","calm","soft-focal-point"],
+        style: ["japandi","scandinavian","soft-neutral"],
+        type: ["landscape","sun","moon","set-of-2"],
+        bestFor: "Bedroom, living room, entryway",
+        visual: "abstract"
+      },
+      {
+        title: "Japandi Line Art Set, Minimal Beige Scandinavian Printable Wall Art",
+        link: "https://studioformacrafts.etsy.com/listing/4463415618",
+        room: ["bedroom","living-room","entryway","home-office"],
+        colors: ["beige","soft-gray","warm-wood"],
+        mood: ["calm","soft-focal-point"],
+        style: ["japandi","minimalist","scandinavian","soft-neutral"],
+        type: ["line-art","set-of-2"],
+        bestFor: "Bedroom, living room, home office",
+        visual: "abstract"
+      },
+      {
+        title: "Japandi Mid Century Abstract Wall Art Set, Neutral Earth Tones",
+        link: "https://studioformacrafts.etsy.com/listing/4462355872",
+        room: ["living-room","home-office","entryway","bedroom"],
+        colors: ["warm-wood","dark-accent","beige"],
+        mood: ["warm","soft-focal-point"],
+        style: ["mid-century","soft-neutral","japandi"],
+        type: ["abstract","geometric","set-of-3"],
+        bestFor: "Living room, home office, entryway",
+        visual: "midcentury"
+      },
+      {
+        title: "Japandi Sun Wall Art Printable, Neutral Beige Minimal Landscape",
+        link: "https://studioformacrafts.etsy.com/listing/4468067720",
+        room: ["bedroom","living-room","entryway"],
+        colors: ["beige","warm-wood"],
+        mood: ["warm","calm"],
+        style: ["japandi","minimalist","soft-neutral"],
+        type: ["landscape","sun"],
+        bestFor: "Bedroom, living room, entryway",
+        visual: "abstract"
+      },
+      {
+        title: "Japandi Typography Prints, Neutral Beige Quote Wall Art",
+        link: "https://studioformacrafts.etsy.com/listing/4479632819",
+        room: ["bedroom","home-office","entryway","living-room"],
+        colors: ["beige","soft-gray","warm-wood"],
+        mood: ["meaningful","calm"],
+        style: ["japandi","minimalist","soft-neutral"],
+        type: ["typography","quote","set-of-2"],
+        bestFor: "Bedroom, home office, reading corner",
+        visual: "typography"
+      },
+      {
+        title: "Japanese Ink Zen Wall Art Set, Sumi-e Mountain Prints",
+        link: "https://studioformacrafts.etsy.com/listing/4495511503",
+        room: ["bedroom","living-room","home-office","entryway"],
+        colors: ["soft-gray","beige","dark-accent"],
+        mood: ["calm","soft-focal-point"],
+        style: ["wabi-sabi","minimalist","japandi"],
+        type: ["zen","landscape","set-of-3"],
+        bestFor: "Bedroom, living room, meditation corner",
+        visual: "zen"
+      },
+      {
+        title: "Mid Century Geometric Wall Art Set, Retro Abstract Poster",
+        link: "https://studioformacrafts.etsy.com/listing/4459350139",
+        room: ["living-room","home-office","entryway"],
+        colors: ["warm-wood","dark-accent"],
+        mood: ["warm","soft-focal-point"],
+        style: ["mid-century"],
+        type: ["geometric","abstract","set-of-3"],
+        bestFor: "Living room, office, entryway",
+        visual: "midcentury"
+      },
+      {
+        title: "Mid Century Geometric Wall Art, Earth Tone Abstract Poster",
+        link: "https://studioformacrafts.etsy.com/listing/4461747344",
+        room: ["living-room","home-office","entryway"],
+        colors: ["warm-wood","dark-accent","beige"],
+        mood: ["warm","soft-focal-point"],
+        style: ["mid-century"],
+        type: ["geometric","abstract"],
+        bestFor: "Living room, office, entryway",
+        visual: "midcentury"
+      },
+      {
+        title: "Mid Century Modern Abstract Art Prints, Retro Geometric Poster Set",
+        link: "https://studioformacrafts.etsy.com/listing/4459912128",
+        room: ["living-room","home-office","entryway"],
+        colors: ["warm-wood","dark-accent"],
+        mood: ["warm","soft-focal-point"],
+        style: ["mid-century"],
+        type: ["geometric","abstract","set-of-3"],
+        bestFor: "Living room, office, gallery wall",
+        visual: "midcentury"
+      },
+      {
+        title: "Minimal Abstract Beige Japandi Print, Neutral Geometric Wall Art",
+        link: "https://studioformacrafts.etsy.com/listing/4478659240",
+        room: ["bedroom","living-room","home-office","entryway"],
+        colors: ["beige","warm-wood","soft-gray"],
+        mood: ["calm","soft-focal-point"],
+        style: ["minimalist","japandi","soft-neutral"],
+        type: ["abstract","geometric"],
+        bestFor: "Bedroom, living room, home office",
+        visual: "abstract"
+      },
+      {
+        title: "Minimal Abstract Wall Art, Beige Geometric Print",
+        link: "https://studioformacrafts.etsy.com/listing/4482478061",
+        room: ["bedroom","living-room","home-office","entryway"],
+        colors: ["beige","soft-gray"],
+        mood: ["calm","soft-focal-point"],
+        style: ["minimalist","japandi","soft-neutral"],
+        type: ["abstract","geometric"],
+        bestFor: "Bedroom, living room, office",
+        visual: "abstract"
+      },
+      {
+        title: "Minimal Beige Abstract Wall Art, Scandinavian Japandi Decor",
+        link: "https://studioformacrafts.etsy.com/listing/4462877447",
+        room: ["bedroom","living-room","entryway"],
+        colors: ["beige","warm-wood","soft-gray"],
+        mood: ["calm","warm"],
+        style: ["japandi","scandinavian","minimalist","soft-neutral"],
+        type: ["abstract"],
+        bestFor: "Bedroom, living room, hallway",
+        visual: "abstract"
+      },
+      {
+        title: "Minimal Botanical Wall Art, Beige Leaf Print",
+        link: "https://studioformacrafts.etsy.com/listing/4481904743",
+        room: ["bedroom","bathroom","entryway","living-room"],
+        colors: ["beige","green","warm-wood"],
+        mood: ["natural","calm"],
+        style: ["japandi","scandinavian","minimalist","soft-neutral"],
+        type: ["botanical","leaf"],
+        bestFor: "Bedroom, bathroom, entryway",
+        visual: "botanical"
+      },
+      {
+        title: "Minimal Eucalyptus Botanical Print",
+        link: "https://studioformacrafts.etsy.com/listing/4472794417",
+        room: ["bedroom","bathroom","entryway","living-room"],
+        colors: ["beige","green","warm-wood","soft-gray"],
+        mood: ["natural","calm"],
+        style: ["japandi","scandinavian","minimalist","soft-neutral"],
+        type: ["botanical","eucalyptus"],
+        bestFor: "Bedroom, bathroom, entryway",
+        visual: "botanical"
+      },
+      {
+        title: "Minimal Typography Wall Art Set – Less But Better + Quiet Luxury",
+        link: "https://studioformacrafts.etsy.com/listing/4473959290",
+        room: ["bedroom","home-office","living-room","entryway"],
+        colors: ["beige","soft-gray","warm-wood"],
+        mood: ["meaningful","calm"],
+        style: ["minimalist","japandi","soft-neutral"],
+        type: ["typography","quote","set-of-3"],
+        bestFor: "Bedroom, home office, living room",
+        visual: "typography"
+      },
+      {
+        title: "Minimalist Abstract Wall Art – Beige Organic Shapes",
+        link: "https://studioformacrafts.etsy.com/listing/4475485260",
+        room: ["bedroom","living-room","entryway"],
+        colors: ["beige","warm-wood"],
+        mood: ["calm","soft-focal-point"],
+        style: ["japandi","minimalist","soft-neutral","wabi-sabi"],
+        type: ["abstract","organic"],
+        bestFor: "Bedroom, living room, entryway",
+        visual: "abstract"
+      },
+      {
+        title: "Minimalist Beige Leaf Botanical Print",
+        link: "https://studioformacrafts.etsy.com/listing/4470785627",
+        room: ["bedroom","bathroom","entryway","living-room"],
+        colors: ["beige","green","warm-wood"],
+        mood: ["natural","calm"],
+        style: ["japandi","scandinavian","minimalist","soft-neutral"],
+        type: ["botanical","leaf"],
+        bestFor: "Bedroom, bathroom, entryway",
+        visual: "botanical"
+      },
+      {
+        title: "Minimalist Olive Branch Botanical Print",
+        link: "https://studioformacrafts.etsy.com/listing/4472290326",
+        room: ["bedroom","bathroom","entryway","living-room"],
+        colors: ["beige","green","warm-wood"],
+        mood: ["natural","calm"],
+        style: ["japandi","scandinavian","minimalist","soft-neutral"],
+        type: ["botanical","olive"],
+        bestFor: "Bedroom, bathroom, entryway",
+        visual: "botanical"
+      },
+      {
+        title: "Minimalist Typography Print, Beige Japandi Quote Poster",
+        link: "https://studioformacrafts.etsy.com/listing/4482972985",
+        room: ["bedroom","home-office","entryway"],
+        colors: ["beige","soft-gray","warm-wood"],
+        mood: ["meaningful","calm"],
+        style: ["minimalist","japandi","soft-neutral"],
+        type: ["typography","quote"],
+        bestFor: "Bedroom, home office, reading corner",
+        visual: "typography"
+      },
+      {
+        title: "Minimalist Typography Prints, Breathe Slow",
+        link: "https://studioformacrafts.etsy.com/listing/4489626543",
+        room: ["bedroom","bathroom","home-office"],
+        colors: ["beige","soft-gray","warm-wood"],
+        mood: ["meaningful","calm"],
+        style: ["minimalist","japandi","soft-neutral"],
+        type: ["typography","quote","set-of-2"],
+        bestFor: "Bedroom, bathroom, home office",
+        visual: "typography"
+      },
+      {
+        title: "Move in Silence Poster | Modern Serif Typography Wall Art",
+        link: "https://studioformacrafts.etsy.com/listing/4474499869",
+        room: ["bedroom","home-office","entryway"],
+        colors: ["beige","soft-gray","warm-wood"],
+        mood: ["meaningful","calm"],
+        style: ["minimalist","japandi","soft-neutral"],
+        type: ["typography","quote"],
+        bestFor: "Bedroom, home office, reading corner",
+        visual: "typography"
+      },
+      {
+        title: "Move With Intention Print, Minimal Beige Typography Poster",
+        link: "https://studioformacrafts.etsy.com/listing/4476404150",
+        room: ["bedroom","home-office","entryway"],
+        colors: ["beige","soft-gray","warm-wood"],
+        mood: ["meaningful","calm"],
+        style: ["minimalist","japandi","soft-neutral"],
+        type: ["typography","quote"],
+        bestFor: "Bedroom, home office, reading corner",
+        visual: "typography"
+      },
+      {
+        title: "Neutral Abstract Wall Art, Japandi Beige Circle Print",
+        link: "https://studioformacrafts.etsy.com/listing/4485849880",
+        room: ["bedroom","living-room","entryway","home-office"],
+        colors: ["beige","warm-wood","soft-gray"],
+        mood: ["calm","soft-focal-point"],
+        style: ["japandi","minimalist","soft-neutral"],
+        type: ["abstract","circle","geometric"],
+        bestFor: "Bedroom, living room, entryway",
+        visual: "abstract"
+      },
+      {
+        title: "Neutral Japandi Abstract Print, Beige Geometric Wall Art",
+        link: "https://studioformacrafts.etsy.com/listing/4480164671",
+        room: ["bedroom","living-room","entryway","home-office"],
+        colors: ["beige","warm-wood","soft-gray"],
+        mood: ["calm","soft-focal-point"],
+        style: ["japandi","minimalist","soft-neutral"],
+        type: ["abstract","geometric"],
+        bestFor: "Bedroom, living room, entryway",
+        visual: "abstract"
+      },
+      {
+        title: "Olive Botanical Print, Minimalist Japandi Scandinavian Wall Art",
+        link: "https://studioformacrafts.etsy.com/listing/4471348218",
+        room: ["bedroom","bathroom","entryway","living-room"],
+        colors: ["beige","green","warm-wood"],
+        mood: ["natural","calm"],
+        style: ["japandi","minimalist","scandinavian","soft-neutral"],
+        type: ["botanical","olive"],
+        bestFor: "Bedroom, bathroom, entryway",
+        visual: "botanical"
+      },
+      {
+        title: "Olive Branch Botanical Print, Minimalist Japandi Wall Art",
+        link: "https://studioformacrafts.etsy.com/listing/4471843506",
+        room: ["bedroom","bathroom","entryway","living-room"],
+        colors: ["beige","green","warm-wood"],
+        mood: ["natural","calm"],
+        style: ["japandi","minimalist","scandinavian","soft-neutral"],
+        type: ["botanical","olive"],
+        bestFor: "Bedroom, bathroom, entryway",
+        visual: "botanical"
+      },
+      {
+        title: "Quiet Mind Print, Minimal Typography Poster",
+        link: "https://studioformacrafts.etsy.com/listing/4479178839",
+        room: ["bedroom","home-office","entryway"],
+        colors: ["beige","soft-gray","warm-wood"],
+        mood: ["meaningful","calm"],
+        style: ["minimalist","japandi","soft-neutral"],
+        type: ["typography","quote"],
+        bestFor: "Bedroom, home office, reading corner",
+        visual: "typography"
+      },
+      {
+        title: "Set of 3 Japandi Typography Prints, Neutral Beige Calm Quotes",
+        link: "https://studioformacrafts.etsy.com/listing/4478153264",
+        room: ["bedroom","home-office","living-room","entryway"],
+        colors: ["beige","soft-gray","warm-wood"],
+        mood: ["meaningful","calm"],
+        style: ["japandi","minimalist","soft-neutral"],
+        type: ["typography","quote","set-of-3"],
+        bestFor: "Bedroom, home office, living room",
+        visual: "typography"
+      },
+      {
+        title: "Set of 3 Japandi Wall Art, Earth Tone Abstract Printable Decor",
+        link: "https://studioformacrafts.etsy.com/listing/4463948578",
+        room: ["bedroom","living-room","entryway"],
+        colors: ["warm-wood","beige"],
+        mood: ["warm","soft-focal-point","calm"],
+        style: ["japandi","scandinavian","soft-neutral"],
+        type: ["abstract","set-of-3"],
+        bestFor: "Bedroom, living room, gallery wall",
+        visual: "abstract"
+      },
+      {
+        title: "Slow Mornings Print, Minimal Japandi Wall Art",
+        link: "https://studioformacrafts.etsy.com/listing/4491642456",
+        room: ["bedroom","kitchen","home-office","entryway"],
+        colors: ["beige","warm-wood","soft-gray"],
+        mood: ["meaningful","calm","warm"],
+        style: ["minimalist","japandi","soft-neutral"],
+        type: ["typography","quote"],
+        bestFor: "Bedroom, breakfast nook, home office",
+        visual: "typography"
+      },
+      {
+        title: "Stay Grounded Typography Print",
+        link: "https://studioformacrafts.etsy.com/listing/4475911444",
+        room: ["bedroom","home-office","entryway"],
+        colors: ["beige","warm-wood","soft-gray"],
+        mood: ["meaningful","calm"],
+        style: ["minimalist","japandi","soft-neutral"],
+        type: ["typography","quote"],
+        bestFor: "Bedroom, home office, reading corner",
+        visual: "typography"
+      },
+      {
+        title: "Still Abstract Typography Print",
+        link: "https://studioformacrafts.etsy.com/listing/4490681806",
+        room: ["bedroom","home-office","entryway","living-room"],
+        colors: ["beige","soft-gray","warm-wood"],
+        mood: ["meaningful","calm","soft-focal-point"],
+        style: ["minimalist","japandi","soft-neutral"],
+        type: ["typography","abstract","quote"],
+        bestFor: "Bedroom, home office, living room",
+        visual: "typography"
+      },
+      {
+        title: "Wabi Sabi Japandi Abstract Wall Art, Neutral Minimalist Poster",
+        link: "https://studioformacrafts.etsy.com/listing/4465387953",
+        room: ["bedroom","living-room","entryway","home-office"],
+        colors: ["beige","warm-wood","soft-gray"],
+        mood: ["calm","soft-focal-point"],
+        style: ["wabi-sabi","japandi","minimalist","soft-neutral"],
+        type: ["abstract","organic"],
+        bestFor: "Bedroom, living room, entryway",
+        visual: "abstract"
+      },
+      {
+        title: "Wash Away Bathroom Print, Minimal Neutral Typography",
+        link: "https://studioformacrafts.etsy.com/listing/4486476050",
+        room: ["bathroom"],
+        colors: ["beige","soft-gray","warm-wood"],
+        mood: ["meaningful","calm"],
+        style: ["minimalist","japandi","soft-neutral"],
+        type: ["bathroom","typography","quote"],
+        bestFor: "Bathroom, guest bathroom",
+        visual: "bathroom"
+      }
+    ];
+
+    const answers = { room:"", colors:"", mood:"", style:"" };
+
+    document.querySelectorAll(".question[data-question]").forEach(questionEl => {
+      const key = questionEl.dataset.question;
+      const chips = questionEl.querySelectorAll(".chip");
+      chips.forEach(chip => {
+        chip.addEventListener("click", () => {
+          chips.forEach(c => c.classList.remove("selected"));
+          chip.classList.add("selected");
+          answers[key] = chip.dataset.value;
+        });
+      });
+    });
+
+    const resultsGrid = document.getElementById("resultsGrid");
+    const resultsHeader = document.getElementById("resultsHeader");
+    const emptyState = document.getElementById("emptyState");
+    const footerShop = document.getElementById("footerShop");
+    const answerSummary = document.getElementById("answerSummary");
+    const quickSearch = document.getElementById("quickSearch");
+
+    document.getElementById("findBtn").addEventListener("click", showMatches);
+    document.getElementById("resetBtn").addEventListener("click", resetAll);
+
+    function showMatches(){
+      resultsGrid.innerHTML = "";
+      answerSummary.innerHTML = "";
+      emptyState.classList.remove("show");
+
+      const isComplete = answers.room && answers.colors && answers.mood && answers.style;
+      const searchText = quickSearch.value.trim().toLowerCase();
+
+      if(!isComplete && !searchText){
+        alert("Please answer all 4 questions or type a search keyword first.");
+        return;
+      }
+
+      const scored = products.map(product => {
+        let score = 0;
+
+        if(answers.room && product.room.includes(answers.room)) score += 5;
+        if(answers.colors && product.colors.includes(answers.colors)) score += 3;
+        if(answers.mood && product.mood.includes(answers.mood)) score += 4;
+        if(answers.style && product.style.includes(answers.style)) score += 4;
+
+        if(product.bestseller) score += 1.5;
+
+        if(searchText){
+          const haystack = [
+            product.title,
+            product.bestFor,
+            ...(product.room || []),
+            ...(product.colors || []),
+            ...(product.mood || []),
+            ...(product.style || []),
+            ...(product.type || [])
+          ].join(" ").toLowerCase();
+
+          const words = searchText
+            .replace(/[^\w\s-]/g, " ")
+            .split(/\s+/)
+            .filter(Boolean);
+
+          words.forEach(word => {
+            if(haystack.includes(word)) score += 2;
+          });
+
+          const synonyms = {
+            sofa:["living-room","soft-focal-point"],
+            couch:["living-room","soft-focal-point"],
+            office:["home-office"],
+            workspace:["home-office"],
+            desk:["home-office"],
+            bath:["bathroom"],
+            toilet:["bathroom"],
+            spa:["bathroom","calm"],
+            plant:["green","natural","botanical"],
+            plants:["green","natural","botanical"],
+            leaf:["green","natural","botanical"],
+            leaves:["green","natural","botanical"],
+            wood:["warm-wood"],
+            wooden:["warm-wood"],
+            cream:["beige"],
+            ivory:["beige"],
+            neutral:["beige","soft-neutral"],
+            quote:["meaningful","typography"],
+            words:["meaningful","typography"],
+            calm:["calm"],
+            cozy:["warm"],
+            warm:["warm"],
+            blue:["blue-accent"],
+            zen:["wabi-sabi","calm"]
+          };
+
+          words.forEach(word => {
+            if(synonyms[word]){
+              synonyms[word].forEach(tag => {
+                if(
+                  product.room.includes(tag) ||
+                  product.colors.includes(tag) ||
+                  product.mood.includes(tag) ||
+                  product.style.includes(tag) ||
+                  product.type.includes(tag)
+                ){
+                  score += 2;
+                }
+              });
+            }
+          });
+        }
+
+        return { ...product, score };
+      });
+
+      scored.sort((a,b) => b.score - a.score);
+
+      const top = scored.filter(item => item.score > 0).slice(0, 9);
+
+      if(!top.length){
+        resultsHeader.classList.add("show");
+        footerShop.classList.add("show");
+        emptyState.classList.add("show");
+        window.scrollTo({ top: resultsHeader.offsetTop - 20, behavior:"smooth" });
+        return;
+      }
+
+      buildAnswerSummary(searchText);
+
+      top.forEach((product,index) => {
+        const card = document.createElement("article");
+        card.className = "card";
+        card.innerHTML = `
+          <div class="art ${product.visual || "abstract"}">
+            <div class="art-title">${shortArtLabel(product)}</div>
+          </div>
+          <div class="card-body">
+            <div class="badge">${getBadge(index)}</div>
+            <h4>${product.title}</h4>
+            <div class="meta"><strong>Best for:</strong> ${product.bestFor}</div>
+            <p class="why">${buildWhyText(product)}</p>
+            <div class="score">Match strength: ${Math.round(product.score)}</div>
+            <div class="card-actions">
+              <a class="link-primary" href="${product.link}" target="_blank" rel="noopener">View on Etsy</a>
+            </div>
+          </div>
+        `;
+        resultsGrid.appendChild(card);
+      });
+
+      resultsHeader.classList.add("show");
+      footerShop.classList.add("show");
+      window.scrollTo({ top: resultsHeader.offsetTop - 20, behavior:"smooth" });
+    }
+
+    function buildAnswerSummary(searchText){
+      const labels = {
+        room: {"bedroom":"Bedroom","living-room":"Living Room","bathroom":"Bathroom","home-office":"Home Office","entryway":"Entryway / Hallway"},
+        colors: {"beige":"Beige / Cream / Ivory","warm-wood":"Warm wood / Earth tones","soft-gray":"White / Soft gray","green":"Green plants / Natural textures","dark-accent":"Dark or modern accents"},
+        mood: {"calm":"More calm","warm":"More warmth","soft-focal-point":"A soft focal point","natural":"A natural touch","meaningful":"A meaningful quote"},
+        style: {"japandi":"Japandi / Scandinavian","minimalist":"Minimalist","soft-neutral":"Soft neutral","wabi-sabi":"Wabi Sabi","mid-century":"Mid Century Modern"}
+      };
+
+      Object.keys(answers).forEach(key => {
+        if(answers[key]){
+          const pill = document.createElement("span");
+          pill.textContent = labels[key][answers[key]];
+          answerSummary.appendChild(pill);
+        }
+      });
+
+      if(searchText){
+        const pill = document.createElement("span");
+        pill.textContent = "Search: " + searchText;
+        answerSummary.appendChild(pill);
+      }
+    }
+
+    function getBadge(index){
+      if(index === 0) return "Best Match";
+      if(index === 1) return "Also Recommended";
+      if(index === 2) return "A Great Option";
+      if(index === 3) return "You May Also Like";
+      if(index === 4) return "Another Match";
+      if(index === 5) return "Suggested Option";
+      return "Explore This Style";
+    }
+
+    function buildWhyText(product){
+      const moodMap = {
+        "calm":"create a calm and peaceful feeling",
+        "warm":"bring more warmth into the space",
+        "soft-focal-point":"add a soft focal point without overwhelming the room",
+        "natural":"bring in a natural and gentle touch",
+        "meaningful":"add a personal and meaningful feeling"
+      };
+
+      const roomMap = {
+        "bedroom":"bedrooms",
+        "living-room":"living rooms",
+        "bathroom":"bathrooms",
+        "home-office":"home offices",
+        "entryway":"entryways and hallways"
+      };
+
+      const colorMap = {
+        "beige":"beige, cream, and ivory interiors",
+        "warm-wood":"warm wood and earth-tone rooms",
+        "soft-gray":"white and soft gray spaces",
+        "green":"homes with plants and natural textures",
+        "dark-accent":"rooms with darker modern accents"
+      };
+
+      const roomText = answers.room ? roomMap[answers.room] : "your space";
+      const colorText = answers.colors ? colorMap[answers.colors] : "your room";
+      const moodText = answers.mood ? moodMap[answers.mood] : "make the room feel more intentional";
+
+      return `This piece may fit your home because it works well in ${roomText}, pairs nicely with ${colorText}, and helps ${moodText}.`;
+    }
+
+    function shortArtLabel(product){
+      if(product.type.includes("bathroom")) return "Bathroom Print";
+      if(product.type.includes("botanical")) return "Botanical Print";
+      if(product.type.includes("typography")) return "Typography Print";
+      if(product.style.includes("mid-century")) return "Mid Century";
+      if(product.type.includes("zen")) return "Zen Wall Art";
+      if(product.type.includes("landscape")) return "Landscape Print";
+      if(product.type.includes("arch")) return "Arch Print";
+      return "Abstract Print";
+    }
+
+    function resetAll(){
+      answers.room = "";
+      answers.colors = "";
+      answers.mood = "";
+      answers.style = "";
+      quickSearch.value = "";
+
+      document.querySelectorAll(".chip").forEach(chip => chip.classList.remove("selected"));
+      resultsGrid.innerHTML = "";
+      answerSummary.innerHTML = "";
+      resultsHeader.classList.remove("show");
+      footerShop.classList.remove("show");
+      emptyState.classList.remove("show");
+
+      window.scrollTo({ top:0, behavior:"smooth" });
+    }
+  </script>
+</body>
+</html>
